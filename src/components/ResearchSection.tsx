@@ -1,0 +1,137 @@
+import { motion } from "framer-motion";
+import { ExternalLink } from "lucide-react";
+
+interface Project {
+  badge: string;
+  badgeColor: string;
+  title: string;
+  description: string;
+  metrics: string;
+  tags: string[];
+  github?: string;
+  live?: string;
+  note?: string;
+}
+
+const projects: Project[] = [
+  {
+    badge: "Species Distribution Modelling",
+    badgeColor: "bg-forest text-primary-foreground",
+    title: "Habitat Suitability Modelling of the Himalayan Ibex",
+    description: "A MaxEnt-based species distribution model mapping 1.6 million km² of suitable habitat across 11 countries. The most statistically rigorous SDM for this species to date.",
+    metrics: "Training AUC 0.977 · Testing AUC 0.960 · CV AUC 0.966±0.010",
+    tags: ["R", "MaxEnt", "29 commits", "20 maps"],
+    github: "https://github.com/Syedinzimam/SDM_Himalayan_Ibex",
+  },
+  {
+    badge: "Biodiversity Analysis",
+    badgeColor: "bg-moss text-primary-foreground",
+    title: "National Biodiversity Hotspot Analysis — Pakistan",
+    description: "A comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
+    metrics: "5,902 records · 846 species · 12 hotspots",
+    tags: ["R", "iNaturalist", "Data Visualization"],
+    github: "https://github.com/Syedinzimam/pakistan-biodiversity-analysis",
+  },
+  {
+    badge: "Lepidopterology",
+    badgeColor: "bg-gold text-ink",
+    title: "First Systematic Butterfly Inventory of Booni, Upper Chitral",
+    description: "An 18-month original field study (Apr 2020–Oct 2021) documenting 23 butterfly species across 5 families — the first systematic lepidopteran inventory for this region.",
+    metrics: "23 species · 5 families · 18 months field data",
+    tags: ["Field Research", "R Markdown", "Original Data"],
+    github: "https://github.com/Syedinzimam",
+    live: "https://syedinzimam.github.io/booni_butterfly_diversity/",
+  },
+  {
+    badge: "Ornithology",
+    badgeColor: "bg-bark text-primary-foreground",
+    title: "Data-Driven Bird Conservation Assessment — Gilgit-Baltistan",
+    description: "The first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
+    metrics: "17,685 observations · 441 species · 5 priority areas",
+    tags: ["R", "Conservation Planning", "eBird"],
+    github: "https://github.com/Syedinzimam",
+    live: "https://syedinzimam.github.io/gb_birds_conservation/",
+  },
+  {
+    badge: "Apex Predator Ecology",
+    badgeColor: "bg-stone text-snow",
+    title: "Snow Leopard Habitat Abandonment in Chitral",
+    description: "An unpublished synthesis investigating the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
+    metrics: "2,282+ trap-nights · Climate-linked analysis",
+    tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews"],
+    note: "Research synthesis — not peer-reviewed. Independent research initiative.",
+  },
+];
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
+  visible: { opacity: 1, y: 0, filter: "blur(0px)" },
+};
+
+export default function ResearchSection() {
+  return (
+    <section id="research" className="py-24 md:py-32 bg-cream">
+      <div className="container max-w-6xl mx-auto px-4 md:px-8">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ staggerChildren: 0.1 }}
+        >
+          <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="mb-12">
+            <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance">Research Portfolio</h2>
+            <p className="text-stone font-body mt-2 text-lg">Data-driven conservation science from the Hindu Kush-Himalaya</p>
+          </motion.div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {projects.map((p, i) => (
+              <motion.article
+                key={i}
+                variants={fadeUp}
+                transition={{ duration: 0.6, delay: i * 0.08 }}
+                className="bg-ivory border border-forest/8 rounded-lg p-6 flex flex-col hover:shadow-lg hover:shadow-forest/5 transition-shadow duration-300 group"
+              >
+                <span className={`inline-block self-start px-3 py-1 rounded-full text-xs font-body ${p.badgeColor} mb-4`}>
+                  {p.badge}
+                </span>
+                <h3 className="font-display text-lg font-semibold text-ink mb-2 leading-snug">{p.title}</h3>
+                <p className="text-sm text-ink/75 font-body mb-3 leading-relaxed flex-1">{p.description}</p>
+                <p className="font-mono-data text-xs text-forest mb-3">{p.metrics}</p>
+                {p.note && <p className="text-xs font-accent text-bark mb-3">{p.note}</p>}
+                <div className="flex flex-wrap gap-1.5 mb-4">
+                  {p.tags.map((tag) => (
+                    <span key={tag} className="px-2 py-0.5 bg-cream text-stone text-xs font-body rounded">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <div className="flex gap-3 mt-auto">
+                  {p.github && (
+                    <a
+                      href={p.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs text-forest hover:text-moss transition-colors font-body"
+                    >
+                      View on GitHub <ExternalLink size={12} />
+                    </a>
+                  )}
+                  {p.live && (
+                    <a
+                      href={p.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs text-bark hover:text-gold transition-colors font-body"
+                    >
+                      Live Report <ExternalLink size={12} />
+                    </a>
+                  )}
+                </div>
+              </motion.article>
+            ))}
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
