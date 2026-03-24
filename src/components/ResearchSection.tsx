@@ -18,7 +18,7 @@ const projects: Project[] = [
     badge: "Species Distribution Modelling",
     badgeColor: "bg-forest text-primary-foreground",
     title: "Habitat Suitability Modelling of the Himalayan Ibex",
-    description: "A MaxEnt-based species distribution model mapping 1.6 million km² of suitable habitat across 11 countries. The most statistically rigorous SDM for this species to date.",
+    description: "I built a MaxEnt-based species distribution model mapping 1.6 million km² of suitable habitat across 11 countries. The most statistically rigorous SDM for this species to date.",
     metrics: "Training AUC 0.977 · Testing AUC 0.960 · CV AUC 0.966±0.010",
     tags: ["R", "MaxEnt", "29 commits", "20 maps"],
     github: "https://github.com/Syedinzimam/SDM_Himalayan_Ibex",
