@@ -125,7 +125,7 @@ export default function ResearchSection() {
                       rel="noopener noreferrer"
                       className="flex items-center gap-1.5 text-xs text-bark hover:text-gold transition-colors font-body"
                     >
-                      Live Report <ExternalLink size={12} />
+                      {p.liveLabel || "Live Report"} <ExternalLink size={12} />
                     </a>
                   )}
                 </div>
