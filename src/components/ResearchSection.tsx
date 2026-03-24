@@ -26,7 +26,7 @@ const projects: Project[] = [
   {
     badge: "Biodiversity Analysis",
     badgeColor: "bg-moss text-primary-foreground",
-    title: "National Biodiversity Hotspot Analysis — Pakistan",
+    title: "National Biodiversity Hotspot Analysis: Pakistan",
     description: "A comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
     metrics: "5,902 records · 846 species · 12 hotspots",
     tags: ["R", "iNaturalist", "Data Visualization"],
