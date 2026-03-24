@@ -18,7 +18,7 @@ const projects: Project[] = [
     badge: "Species Distribution Modelling",
     badgeColor: "bg-forest text-primary-foreground",
     title: "Habitat Suitability Modelling of the Himalayan Ibex",
-    description: "A MaxEnt-based species distribution model mapping 1.6 million km² of suitable habitat across 11 countries. The most statistically rigorous SDM for this species to date.",
+    description: "I built a MaxEnt-based species distribution model mapping 1.6 million km² of suitable habitat across 11 countries. The most statistically rigorous SDM for this species to date.",
     metrics: "Training AUC 0.977 · Testing AUC 0.960 · CV AUC 0.966±0.010",
     tags: ["R", "MaxEnt", "29 commits", "20 maps"],
     github: "https://github.com/Syedinzimam/SDM_Himalayan_Ibex",
@@ -26,8 +26,8 @@ const projects: Project[] = [
   {
     badge: "Biodiversity Analysis",
     badgeColor: "bg-moss text-primary-foreground",
-    title: "National Biodiversity Hotspot Analysis — Pakistan",
-    description: "A comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
+    title: "National Biodiversity Hotspot Analysis: Pakistan",
+    description: "I conducted a comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
     metrics: "5,902 records · 846 species · 12 hotspots",
     tags: ["R", "iNaturalist", "Data Visualization"],
     github: "https://github.com/Syedinzimam/pakistan-biodiversity-analysis",
@@ -36,7 +36,7 @@ const projects: Project[] = [
     badge: "Lepidopterology",
     badgeColor: "bg-gold text-ink",
     title: "First Systematic Butterfly Inventory of Booni, Upper Chitral",
-    description: "An 18-month original field study (Apr 2020–Oct 2021) documenting 23 butterfly species across 5 families — the first systematic lepidopteran inventory for this region.",
+    description: "I conducted an 18-month original field study (Apr 2020 to Oct 2021) documenting 23 butterfly species across 5 families, the first systematic lepidopteran inventory for this region.",
     metrics: "23 species · 5 families · 18 months field data",
     tags: ["Field Research", "R Markdown", "Original Data"],
     github: "https://github.com/Syedinzimam",
@@ -45,8 +45,8 @@ const projects: Project[] = [
   {
     badge: "Ornithology",
     badgeColor: "bg-bark text-primary-foreground",
-    title: "Data-Driven Bird Conservation Assessment — Gilgit-Baltistan",
-    description: "The first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
+    title: "Data-Driven Bird Conservation Assessment: Gilgit-Baltistan",
+    description: "I performed the first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
     metrics: "17,685 observations · 441 species · 5 priority areas",
     tags: ["R", "Conservation Planning", "eBird"],
     github: "https://github.com/Syedinzimam",
@@ -56,10 +56,10 @@ const projects: Project[] = [
     badge: "Apex Predator Ecology",
     badgeColor: "bg-stone text-snow",
     title: "Snow Leopard Habitat Abandonment in Chitral",
-    description: "An unpublished synthesis investigating the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
+    description: "I investigated the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
     metrics: "2,282+ trap-nights · Climate-linked analysis",
     tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews"],
-    note: "Research synthesis — not peer-reviewed. Independent research initiative.",
+    note: "Research synthesis, not peer-reviewed. Independent research initiative.",
   },
 ];
 
@@ -80,7 +80,7 @@ export default function ResearchSection() {
         >
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="mb-12">
             <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance">Research Portfolio</h2>
-            <p className="text-stone font-body mt-2 text-lg">Data-driven conservation science from the Hindu Kush-Himalaya</p>
+            <p className="text-stone font-body mt-2 text-lg">My data-driven conservation science from the Hindu Kush-Himalaya</p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

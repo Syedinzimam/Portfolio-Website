@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Bug, Bird, Globe } from "lucide-react";
+import { ExternalLink, Bug, Bird } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
@@ -55,6 +55,7 @@ export default function FieldWorkSection() {
               <p className="text-sm text-ink/75 font-body">
                 Notable firsts: <span className="font-accent text-bark">Hottentotta alticola</span> scorpion, Chitral gecko, Chitral inky skipper butterfly
               </p>
+
               <a
                 href="https://www.inaturalist.org/people/syed_inzimam"
                 target="_blank"
@@ -72,25 +73,10 @@ export default function FieldWorkSection() {
                 <h3 className="font-display text-lg font-semibold text-ink">Pakistan Butterfly Society</h3>
               </div>
               <p className="text-sm text-ink/80 font-body">
-                Regional Coordinator for Gilgit-Baltistan (Aug 2023–present). Contributing to systematic butterfly documentation across one of Pakistan's most biodiverse regions.
+                I serve as Regional Coordinator for Gilgit-Baltistan (Aug 2023 to present), contributing to systematic butterfly documentation across one of Pakistan's most biodiverse regions.
               </p>
             </div>
 
-            {/* Website */}
-            <div className="space-y-2">
-              <div className="flex items-center gap-2 text-moss">
-                <Globe size={18} />
-                <h3 className="font-display text-lg font-semibold text-ink">Personal Wildlife Website</h3>
-              </div>
-              <a
-                href="https://sites.google.com/view/syedinzimam-wildlife"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm text-forest hover:text-moss transition-colors font-body"
-              >
-                Visit Wildlife Site <ExternalLink size={13} />
-              </a>
-            </div>
           </motion.div>
         </motion.div>
       </div>

@@ -1,13 +1,4 @@
 import { motion } from "framer-motion";
-import { GraduationCap, MapPin, Leaf, FlaskConical } from "lucide-react";
-
-const highlights = [
-  { icon: GraduationCap, text: "BSc Forestry — Pakistan Forest Institute / Univ. of Peshawar" },
-  { icon: GraduationCap, text: "BS Zoology (CGPA 3.92/4.0) — Virtual University of Pakistan" },
-  { icon: MapPin, text: "Booni, Upper Chitral, Pakistan" },
-  { icon: Leaf, text: "Regional Coordinator, Pakistan Butterfly Society (Gilgit-Baltistan)" },
-  { icon: FlaskConical, text: "Citizen Scientist, iNaturalist (226 observations, 156 species)" },
-];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
@@ -44,28 +35,14 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-4 text-ink/85 font-body text-base leading-relaxed max-w-prose text-pretty">
               <p>
-                Syed Inzimam Ali Shah is a conservation biologist from Booni, Upper Chitral, Pakistan — one of the most biodiverse mountain regions on Earth. With a dual academic background in Forestry (Pakistan Forest Institute / University of Peshawar) and Zoology (Virtual University of Pakistan, CGPA 3.92/4.0), he bridges ecosystem-level and species-level thinking in ways few researchers can.
+                I am a conservation biologist from Booni, Upper Chitral, Pakistan, one of the most biodiverse mountain regions on Earth. With a dual academic background in Forestry and Zoology, I bridge ecosystem-level and species-level thinking in ways few researchers can.
               </p>
               <p>
-                Growing up alongside his father, a Range Wildlife Officer, Shah developed an intimate connection to the wildlife of the Hindu Kush-Himalaya. That connection has since evolved into rigorous scientific inquiry: from species distribution modelling and biodiversity analysis to citizen science and field documentation.
+                Growing up alongside my father, a Range Wildlife Officer, I developed an intimate connection to the wildlife of the Hindu Kush-Himalaya. That connection has since evolved into rigorous scientific inquiry: from species distribution modelling and biodiversity analysis to citizen science and field documentation.
               </p>
               <p>
-                His goal is to pursue an MS in wildlife conservation or ecology internationally, and return to Pakistan to build the conservation science infrastructure his homeland deserves.
+                My goal is to pursue an MS in wildlife conservation or ecology internationally, and return to Pakistan to build the conservation science infrastructure my homeland deserves.
               </p>
-            </div>
-
-            <div className="grid gap-3 pt-4">
-              {highlights.map((h, i) => (
-                <motion.div
-                  key={i}
-                  variants={fadeUp}
-                  transition={{ duration: 0.5, delay: 0.3 + i * 0.08 }}
-                  className="flex items-start gap-3 px-4 py-3 bg-cream rounded-md border border-forest/8"
-                >
-                  <h.icon size={16} className="text-forest mt-0.5 shrink-0" />
-                  <span className="text-sm text-ink/80 font-body">{h.text}</span>
-                </motion.div>
-              ))}
             </div>
           </motion.div>
         </motion.div>
