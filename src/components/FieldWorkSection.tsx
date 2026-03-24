@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Bug, Bird, Globe } from "lucide-react";
+import { ExternalLink, Bug, Bird } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
