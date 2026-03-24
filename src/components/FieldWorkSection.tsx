@@ -55,6 +55,7 @@ export default function FieldWorkSection() {
               <p className="text-sm text-ink/75 font-body">
                 Notable firsts: <span className="font-accent text-bark">Hottentotta alticola</span> scorpion, Chitral gecko, Chitral inky skipper butterfly
               </p>
+
               <a
                 href="https://www.inaturalist.org/people/syed_inzimam"
                 target="_blank"
