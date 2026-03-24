@@ -73,7 +73,7 @@ export default function FieldWorkSection() {
                 <h3 className="font-display text-lg font-semibold text-ink">Pakistan Butterfly Society</h3>
               </div>
               <p className="text-sm text-ink/80 font-body">
-                Regional Coordinator for Gilgit-Baltistan (Aug 2023–present). Contributing to systematic butterfly documentation across one of Pakistan's most biodiverse regions.
+                I serve as Regional Coordinator for Gilgit-Baltistan (Aug 2023 to present), contributing to systematic butterfly documentation across one of Pakistan's most biodiverse regions.
               </p>
             </div>
 

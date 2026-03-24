@@ -80,7 +80,7 @@ export default function ResearchSection() {
         >
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="mb-12">
             <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance">Research Portfolio</h2>
-            <p className="text-stone font-body mt-2 text-lg">Data-driven conservation science from the Hindu Kush-Himalaya</p>
+            <p className="text-stone font-body mt-2 text-lg">My data-driven conservation science from the Hindu Kush-Himalaya</p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

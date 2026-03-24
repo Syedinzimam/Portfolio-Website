@@ -76,7 +76,7 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 0.55 }}
           className="font-accent text-lg md:text-xl text-bark max-w-lg mb-10"
         >
-          From the mountains of Chitral to the frontiers of conservation science
+           From the mountains of Chitral to the frontiers of conservation science
         </motion.p>
 
         <motion.div
