@@ -31,7 +31,7 @@ const projects: Project[] = [
     description: "I conducted a comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
     metrics: "5,902 records · 846 species · 12 hotspots",
     tags: ["R", "iNaturalist", "Data Visualization"],
-    github: "https://github.com/Syedinzimam/pakistan-biodiversity-analysis",
+    github: "https://github.com/Syedinzimam/pakistan_biodiversity_analysis",
   },
   {
     badge: "Lepidopterology",
@@ -40,8 +40,8 @@ const projects: Project[] = [
     description: "I conducted an 18-month original field study (Apr 2020 to Oct 2021) documenting 23 butterfly species across 5 families, the first systematic lepidopteran inventory for this region.",
     metrics: "23 species · 5 families · 18 months field data",
     tags: ["Field Research", "R Markdown", "Original Data"],
-    github: "https://github.com/Syedinzimam",
-    live: "https://syedinzimam.github.io/booni_butterfly_diversity/",
+    github: "https://github.com/Syedinzimam/booni_butterfly_diversity",
+    live: "https://syedinzimam.github.io/booni_butterfly_diversity/reports/05_final_report.html",
   },
   {
     badge: "Ornithology",
@@ -50,8 +50,8 @@ const projects: Project[] = [
     description: "I performed the first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
     metrics: "17,685 observations · 441 species · 5 priority areas",
     tags: ["R", "Conservation Planning", "eBird"],
-    github: "https://github.com/Syedinzimam",
-    live: "https://syedinzimam.github.io/gb_birds_conservation/",
+    github: "https://github.com/Syedinzimam/gb_birds_conservation",
+    live: "https://syedinzimam.github.io/gb_birds_conservation/reports/analysis_report.html",
   },
   {
     badge: "Apex Predator Ecology",
