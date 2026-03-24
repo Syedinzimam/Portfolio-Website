@@ -45,8 +45,8 @@ const projects: Project[] = [
   {
     badge: "Ornithology",
     badgeColor: "bg-bark text-primary-foreground",
-    title: "Data-Driven Bird Conservation Assessment — Gilgit-Baltistan",
-    description: "The first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
+    title: "Data-Driven Bird Conservation Assessment: Gilgit-Baltistan",
+    description: "I performed the first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
     metrics: "17,685 observations · 441 species · 5 priority areas",
     tags: ["R", "Conservation Planning", "eBird"],
     github: "https://github.com/Syedinzimam",
