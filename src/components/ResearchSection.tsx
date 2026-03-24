@@ -56,10 +56,10 @@ const projects: Project[] = [
     badge: "Apex Predator Ecology",
     badgeColor: "bg-stone text-snow",
     title: "Snow Leopard Habitat Abandonment in Chitral",
-    description: "An unpublished synthesis investigating the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
+    description: "I investigated the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
     metrics: "2,282+ trap-nights · Climate-linked analysis",
     tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews"],
-    note: "Research synthesis — not peer-reviewed. Independent research initiative.",
+    note: "Research synthesis, not peer-reviewed. Independent research initiative.",
   },
 ];
 
