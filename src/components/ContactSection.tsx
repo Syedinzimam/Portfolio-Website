@@ -28,7 +28,7 @@ export default function ContactSection() {
             Let's Build Conservation Science Together
           </motion.h2>
           <motion.p variants={fadeUp} transition={{ duration: 0.6 }} className="text-stone font-body max-w-lg mx-auto mb-12 text-pretty">
-            Currently seeking MS/graduate program opportunities in wildlife conservation, wildlife ecology, and conservation biology. Open to collaborations, research partnerships, and academic opportunities.
+            I am currently seeking MS/graduate program opportunities in wildlife conservation, wildlife ecology, and conservation biology. I am open to collaborations, research partnerships, and academic opportunities.
           </motion.p>
 
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex flex-wrap justify-center gap-4">
