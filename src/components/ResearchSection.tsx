@@ -62,6 +62,7 @@ const projects: Project[] = [
     tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews", "Synthesis Paper"],
     note: "Research synthesis, not peer-reviewed. Independent research initiative.",
     live: "/papers/snow-leopard-synthesis.pdf",
+    liveLabel: "Read Full Paper",
   },
 ];
 
