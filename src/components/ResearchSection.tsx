@@ -36,7 +36,7 @@ const projects: Project[] = [
     badge: "Lepidopterology",
     badgeColor: "bg-gold text-ink",
     title: "First Systematic Butterfly Inventory of Booni, Upper Chitral",
-    description: "An 18-month original field study (Apr 2020–Oct 2021) documenting 23 butterfly species across 5 families — the first systematic lepidopteran inventory for this region.",
+    description: "I conducted an 18-month original field study (Apr 2020 to Oct 2021) documenting 23 butterfly species across 5 families, the first systematic lepidopteran inventory for this region.",
     metrics: "23 species · 5 families · 18 months field data",
     tags: ["Field Research", "R Markdown", "Original Data"],
     github: "https://github.com/Syedinzimam",
