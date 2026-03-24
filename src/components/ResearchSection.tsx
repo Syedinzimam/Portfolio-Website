@@ -10,6 +10,7 @@ interface Project {
   tags: string[];
   github?: string;
   live?: string;
+  liveLabel?: string;
   note?: string;
 }
 
