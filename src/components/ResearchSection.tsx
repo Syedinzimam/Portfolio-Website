@@ -10,6 +10,7 @@ interface Project {
   tags: string[];
   github?: string;
   live?: string;
+  liveLabel?: string;
   note?: string;
 }
 
@@ -55,11 +56,13 @@ const projects: Project[] = [
   {
     badge: "Apex Predator Ecology",
     badgeColor: "bg-stone text-snow",
-    title: "Snow Leopard Habitat Abandonment in Chitral",
-    description: "I investigated the disappearance of snow leopard detections in Chitral Gol National Park since 2012 (2,282+ trap-nights), linking absence to climate-driven habitat shifts.",
-    metrics: "2,282+ trap-nights · Climate-linked analysis",
-    tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews"],
+    title: "Historical Presence, Contemporary Absence: Snow Leopard Habitat Abandonment in Chitral Gol National Park and Tooshi-Shasha Game Reserve",
+    description: "I synthesized historical records, 2,282+ camera-trap nights (2011 to 2019), and regional climate data (1981 to 2021) to investigate why snow leopards vanished from CGNP-TSGR after 2012. My analysis links their absence to a 1.2 to 1.6°C temperature rise and 12 to 15% per-decade snow cover decline, suggesting climate-driven thermal habitat compression.",
+    metrics: "2,282+ trap-nights · 1.2 to 1.6°C warming · 46 years staff testimony",
+    tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews", "Synthesis Paper"],
     note: "Research synthesis, not peer-reviewed. Independent research initiative.",
+    live: "/papers/snow-leopard-synthesis.pdf",
+    liveLabel: "Read Full Paper",
   },
 ];
 
@@ -123,7 +126,7 @@ export default function ResearchSection() {
                       rel="noopener noreferrer"
                       className="flex items-center gap-1.5 text-xs text-bark hover:text-gold transition-colors font-body"
                     >
-                      Live Report <ExternalLink size={12} />
+                      {p.liveLabel || "Live Report"} <ExternalLink size={12} />
                     </a>
                   )}
                 </div>
