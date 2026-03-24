@@ -50,8 +50,8 @@ const projects: Project[] = [
     description: "I performed the first comprehensive, data-driven bird conservation analysis for Gilgit-Baltistan: 17,685 observations, 441 species, 370 priority species, and 5 priority conservation areas.",
     metrics: "17,685 observations · 441 species · 5 priority areas",
     tags: ["R", "Conservation Planning", "eBird"],
-    github: "https://github.com/Syedinzimam",
-    live: "https://syedinzimam.github.io/gb_birds_conservation/",
+    github: "https://github.com/Syedinzimam/gb_birds_conservation",
+    live: "https://syedinzimam.github.io/gb_birds_conservation/reports/analysis_report.html",
   },
   {
     badge: "Apex Predator Ecology",
