@@ -76,21 +76,6 @@ export default function FieldWorkSection() {
               </p>
             </div>
 
-            {/* Website */}
-            <div className="space-y-2">
-              <div className="flex items-center gap-2 text-moss">
-                <Globe size={18} />
-                <h3 className="font-display text-lg font-semibold text-ink">Personal Wildlife Website</h3>
-              </div>
-              <a
-                href="https://sites.google.com/view/syedinzimam-wildlife"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm text-forest hover:text-moss transition-colors font-body"
-              >
-                Visit Wildlife Site <ExternalLink size={13} />
-              </a>
-            </div>
           </motion.div>
         </motion.div>
       </div>
