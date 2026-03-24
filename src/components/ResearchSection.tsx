@@ -40,8 +40,8 @@ const projects: Project[] = [
     description: "I conducted an 18-month original field study (Apr 2020 to Oct 2021) documenting 23 butterfly species across 5 families, the first systematic lepidopteran inventory for this region.",
     metrics: "23 species · 5 families · 18 months field data",
     tags: ["Field Research", "R Markdown", "Original Data"],
-    github: "https://github.com/Syedinzimam",
-    live: "https://syedinzimam.github.io/booni_butterfly_diversity/",
+    github: "https://github.com/Syedinzimam/booni_butterfly_diversity",
+    live: "https://syedinzimam.github.io/booni_butterfly_diversity/reports/05_final_report.html",
   },
   {
     badge: "Ornithology",
