@@ -31,7 +31,7 @@ const projects: Project[] = [
     description: "I conducted a comprehensive analysis of 5,902 biodiversity records spanning 846 species, identifying 12 priority hotspots with 13 original visualizations.",
     metrics: "5,902 records · 846 species · 12 hotspots",
     tags: ["R", "iNaturalist", "Data Visualization"],
-    github: "https://github.com/Syedinzimam/pakistan-biodiversity-analysis",
+    github: "https://github.com/Syedinzimam/pakistan_biodiversity_analysis",
   },
   {
     badge: "Lepidopterology",
