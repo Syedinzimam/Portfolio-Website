@@ -108,12 +108,25 @@ export default function EducationSection() {
                 className="flex flex-wrap gap-2 mt-4"
               >
                 {certifications.map((cert) => (
-                  <span
-                    key={cert}
-                    className="px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8"
-                  >
-                    {cert}
-                  </span>
+                  cert.link ? (
+                    <a
+                      key={cert.name}
+                      href={cert.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8 hover:border-forest/25 hover:text-forest transition-colors"
+                    >
+                      {cert.name} ({cert.platform})
+                      <ExternalLink size={10} />
+                    </a>
+                  ) : (
+                    <span
+                      key={cert.name}
+                      className="px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8"
+                    >
+                      {cert.name} ({cert.platform})
+                    </span>
+                  )
                 ))}
               </motion.div>
             )}
