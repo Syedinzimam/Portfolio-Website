@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { ChevronDown, ExternalLink } from "lucide-react";
+import { ChevronDown, ExternalLink, Eye } from "lucide-react";
 
 const timeline = [
   {
@@ -35,13 +35,13 @@ const certifications = [
   { name: "R Programming Fundamentals", platform: "StanfordOnline/edX", link: null },
   { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO" },
   { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD" },
-  { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM" },
+  { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM", pdf: "/certificates/excel-coursera.pdf" },
   { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77" },
   { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a" },
   { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
   { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee" },
   { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC" },
-  { name: "Climate Champion", platform: "UN CC:Learn", link: null },
+  { name: "Climate Champion", platform: "UN CC:Learn", link: null, pdf: "/certificates/climate-champion.pdf" },
   { name: "Migration", platform: "Open University", link: "https://www.open.edu/openlearn/profiles/zs225398/achievements" },
   { name: "Word 2019 Beginner", platform: "Kaya", link: "https://kayaconnect.org/pluginfile.php/1/tool_certificate/issues/1774339131/0267519280SA" },
   { name: "Typing Beginner Assessment", platform: "Typing.com", link: "https://www.typing.com/student/verify#375149494-170764438" },
@@ -108,25 +108,19 @@ export default function EducationSection() {
                 className="flex flex-wrap gap-2 mt-4"
               >
                 {certifications.map((cert) => (
-                  cert.link ? (
-                    <a
-                      key={cert.name}
-                      href={cert.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8 hover:border-forest/25 hover:text-forest transition-colors"
-                    >
-                      {cert.name} ({cert.platform})
-                      <ExternalLink size={10} />
-                    </a>
-                  ) : (
-                    <span
-                      key={cert.name}
-                      className="px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8"
-                    >
-                      {cert.name} ({cert.platform})
-                    </span>
-                  )
+                  <span key={cert.name} className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8">
+                    {cert.name} ({cert.platform})
+                    {cert.link && (
+                      <a href={cert.link} target="_blank" rel="noopener noreferrer" className="hover:text-forest transition-colors" title="Verify">
+                        <ExternalLink size={10} />
+                      </a>
+                    )}
+                    {cert.pdf && (
+                      <a href={cert.pdf} target="_blank" rel="noopener noreferrer" className="hover:text-forest transition-colors" title="View Certificate">
+                        <Eye size={10} />
+                      </a>
+                    )}
+                  </span>
                 ))}
               </motion.div>
             )}
