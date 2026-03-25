@@ -30,21 +30,21 @@ const timeline = [
 ];
 
 const certifications = [
-  { name: "Ecology in R", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-1555c086-9426-4876-8a77-556075630bb5" },
+  { name: "Ecology in R", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-1555c086-9426-4876-8a77-556075630bb5", certImg: "/certificates/ecology-r-udemy.jpg" },
   { name: "R for Researchers: From Basics to Advanced Analysis", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-59732c7c-b798-4ced-856a-baa57acdb25e" },
   { name: "R Programming Fundamentals", platform: "StanfordOnline/edX", link: null },
-  { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO" },
-  { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD" },
+  { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO", certImg: "/certificates/statistics-coursera.jpg" },
+  { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD", certImg: "/certificates/research-methods-coursera.jpg" },
   { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM", certImg: "/certificates/excel-coursera.jpg" },
-  { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77" },
-  { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a" },
+  { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77", certImg: "/certificates/excel-udemy.jpg" },
+  { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a", certImg: "/certificates/wildlife-conservation-ecosystems.jpg" },
   { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
-  { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee" },
-  { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC" },
+  { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee", certImg: "/certificates/wildlife-tracking.jpg" },
+  { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC", certImg: "/certificates/wildlife-conservation-intro.jpg" },
   { name: "Climate Champion", platform: "UN CC:Learn", link: null, certImg: "/certificates/climate-champion.jpg" },
-  { name: "Migration", platform: "Open University", link: "https://www.open.edu/openlearn/profiles/zs225398/achievements" },
-  { name: "Word 2019 Beginner", platform: "Kaya", link: "https://kayaconnect.org/pluginfile.php/1/tool_certificate/issues/1774339131/0267519280SA" },
-  { name: "Typing Beginner Assessment", platform: "Typing.com", link: "https://www.typing.com/student/verify#375149494-170764438" },
+  { name: "Migration", platform: "Open University", link: "https://www.open.edu/openlearn/profiles/zs225398/achievements", certImg: "/certificates/migration.jpg" },
+  { name: "Word 2019 Beginner", platform: "Kaya", link: "https://kayaconnect.org/pluginfile.php/1/tool_certificate/issues/1774339131/0267519280SA", certImg: "/certificates/word-kaya.jpg" },
+  { name: "Typing Beginner Assessment", platform: "Typing.com", link: "https://www.typing.com/student/verify#375149494-170764438", certImg: "/certificates/typing.jpg" },
 ];
 
 const fadeUp = {
