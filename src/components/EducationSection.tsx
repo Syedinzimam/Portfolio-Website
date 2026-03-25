@@ -54,6 +54,7 @@ const fadeUp = {
 
 export default function EducationSection() {
   const [certsOpen, setCertsOpen] = useState(false);
+  const [viewingCert, setViewingCert] = useState<string | null>(null);
 
   return (
     <section id="education" className="py-24 md:py-32 bg-ivory">
