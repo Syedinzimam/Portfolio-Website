@@ -116,10 +116,10 @@ export default function EducationSection() {
                         <ExternalLink size={10} />
                       </a>
                     )}
-                    {cert.pdf && (
-                      <a href={cert.pdf} target="_blank" rel="noopener noreferrer" className="hover:text-forest transition-colors" title="View Certificate">
+                    {cert.certImg && (
+                      <button onClick={() => setViewingCert(cert.certImg!)} className="hover:text-forest transition-colors" title="View Certificate">
                         <Eye size={10} />
-                      </a>
+                      </button>
                     )}
                   </span>
                 ))}
