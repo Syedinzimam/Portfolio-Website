@@ -35,7 +35,7 @@ const certifications = [
   { name: "R Programming Fundamentals", platform: "StanfordOnline/edX", link: null },
   { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO" },
   { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD" },
-  { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM", pdf: "/certificates/excel-coursera.pdf" },
+  { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM", certImg: "/certificates/excel-coursera.jpg" },
   { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77" },
   { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a" },
   { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
