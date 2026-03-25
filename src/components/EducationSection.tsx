@@ -128,6 +128,18 @@ export default function EducationSection() {
           </motion.div>
         </motion.div>
       </div>
+
+      {/* Certificate Image Modal */}
+      {viewingCert && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/70 backdrop-blur-sm" onClick={() => setViewingCert(null)}>
+          <div className="relative max-w-2xl w-full mx-4" onClick={(e) => e.stopPropagation()}>
+            <button onClick={() => setViewingCert(null)} className="absolute -top-10 right-0 text-cream hover:text-white transition-colors">
+              <X size={24} />
+            </button>
+            <img src={viewingCert} alt="Certificate" className="w-full rounded-lg shadow-2xl" />
+          </div>
+        </div>
+      )}
     </section>
   );
 }
