@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, ExternalLink } from "lucide-react";
 
 const timeline = [
   {
@@ -30,15 +30,21 @@ const timeline = [
 ];
 
 const certifications = [
-  "Ecology in R (Udemy)",
-  "R for Researchers (Udemy)",
-  "Climate Champion (UN CC:Learn)",
-  "Understanding Research Methods (SOAS/Coursera)",
-  "Intro to Ornithology (Alison)",
-  "Wildlife Conservation & Ecosystems (Alison)",
-  "Wildlife Tracking & Monitoring (Alison)",
-  "Introduction to Statistics (Stanford/Coursera)",
-  "Migration (Open University)",
+  { name: "Ecology in R", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-1555c086-9426-4876-8a77-556075630bb5" },
+  { name: "R for Researchers: From Basics to Advanced Analysis", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-59732c7c-b798-4ced-856a-baa57acdb25e" },
+  { name: "R Programming Fundamentals", platform: "StanfordOnline/edX", link: null },
+  { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO" },
+  { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD" },
+  { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM" },
+  { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77" },
+  { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a" },
+  { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
+  { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee" },
+  { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC" },
+  { name: "Climate Champion", platform: "UN CC:Learn", link: null },
+  { name: "Migration", platform: "Open University", link: "https://www.open.edu/openlearn/profiles/zs225398/achievements" },
+  { name: "Word 2019 Beginner", platform: "Kaya", link: "https://kayaconnect.org/pluginfile.php/1/tool_certificate/issues/1774339131/0267519280SA" },
+  { name: "Typing Beginner Assessment", platform: "Typing.com", link: "https://www.typing.com/student/verify#375149494-170764438" },
 ];
 
 const fadeUp = {
@@ -102,12 +108,25 @@ export default function EducationSection() {
                 className="flex flex-wrap gap-2 mt-4"
               >
                 {certifications.map((cert) => (
-                  <span
-                    key={cert}
-                    className="px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8"
-                  >
-                    {cert}
-                  </span>
+                  cert.link ? (
+                    <a
+                      key={cert.name}
+                      href={cert.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8 hover:border-forest/25 hover:text-forest transition-colors"
+                    >
+                      {cert.name} ({cert.platform})
+                      <ExternalLink size={10} />
+                    </a>
+                  ) : (
+                    <span
+                      key={cert.name}
+                      className="px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8"
+                    >
+                      {cert.name} ({cert.platform})
+                    </span>
+                  )
                 ))}
               </motion.div>
             )}
