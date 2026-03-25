@@ -41,7 +41,7 @@ const certifications = [
   { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
   { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee" },
   { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC" },
-  { name: "Climate Champion", platform: "UN CC:Learn", link: null },
+  { name: "Climate Champion", platform: "UN CC:Learn", link: null, pdf: "/certificates/climate-champion.pdf" },
   { name: "Migration", platform: "Open University", link: "https://www.open.edu/openlearn/profiles/zs225398/achievements" },
   { name: "Word 2019 Beginner", platform: "Kaya", link: "https://kayaconnect.org/pluginfile.php/1/tool_certificate/issues/1774339131/0267519280SA" },
   { name: "Typing Beginner Assessment", platform: "Typing.com", link: "https://www.typing.com/student/verify#375149494-170764438" },
