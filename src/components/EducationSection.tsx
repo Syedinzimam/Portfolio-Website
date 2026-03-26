@@ -31,7 +31,7 @@ const timeline = [
 
 const certifications = [
   { name: "Ecology in R", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-1555c086-9426-4876-8a77-556075630bb5", certImg: "/certificates/ecology-r-udemy.jpg" },
-  { name: "R for Researchers: From Basics to Advanced Analysis", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-59732c7c-b798-4ced-856a-baa57acdb25e" },
+  { name: "R for Researchers: From Basics to Advanced Analysis", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-59732c7c-b798-4ced-856a-baa57acdb25e", certImg: "/certificates/r-researchers-udemy.jpg" },
   { name: "R Programming Fundamentals", platform: "StanfordOnline/edX", link: null },
   { name: "Introduction to Statistics", platform: "Stanford/Coursera", link: "https://www.coursera.org/account/accomplishments/verify/EZB25CV6LLAO", certImg: "/certificates/statistics-coursera.jpg" },
   { name: "Understanding Research Methods", platform: "SOAS/Coursera", link: "https://coursera.org/verify/UAH79TF5CYOD", certImg: "/certificates/research-methods-coursera.jpg" },
