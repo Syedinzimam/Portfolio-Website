@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Bug, Bird } from "lucide-react";
+import collageImg from "@/assets/gallery/collage.jpeg";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
