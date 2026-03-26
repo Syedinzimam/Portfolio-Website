@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { X, ZoomIn } from "lucide-react";
-import collageImg from "@/assets/gallery/collage.jpeg";
 
 interface GalleryItem {
   src: string;
@@ -10,7 +9,8 @@ interface GalleryItem {
 }
 
 const galleryItems: GalleryItem[] = [
-  { src: collageImg, alt: "Wildlife and nature collage from fieldwork", caption: "Citizen science & volunteer fieldwork — butterflies, birds, reptiles, flora, and landscapes from national parks across Pakistan" },
+  // Add your photos here with this format:
+  // { src: "/gallery/photo-name.jpg", alt: "Short alt text", caption: "Description of the photo" },
 ];
 
 const fadeUp = {
