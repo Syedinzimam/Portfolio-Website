@@ -15,7 +15,7 @@ const skillGroups = [
   },
   {
     label: "Software",
-    skills: ["MS Office", "Excel", "iNaturalist", "QGIS (basic)"],
+    skills: ["RStudio", "MS Office", "Excel", "iNaturalist", "GIS (basic)"],
   },
 ];
 
