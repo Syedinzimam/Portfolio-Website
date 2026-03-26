@@ -7,7 +7,8 @@ const navLinks = [
   { label: "Field Work", href: "#fieldwork" },
   { label: "Skills", href: "#skills" },
   { label: "Education", href: "#education" },
-  { label: "Blog", href: "#blog" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Blogs", href: "#blog" },
   { label: "Contact", href: "#contact" },
 ];
 

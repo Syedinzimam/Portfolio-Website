@@ -35,7 +35,7 @@ export default function BlogSection() {
           transition={{ staggerChildren: 0.1 }}
         >
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="mb-12">
-            <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance">Blog</h2>
+            <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance">Blogs</h2>
             <p className="text-stone font-body mt-2 text-lg">Thoughts on conservation, fieldwork, and wildlife science</p>
           </motion.div>
 
