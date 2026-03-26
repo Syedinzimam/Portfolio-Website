@@ -7,7 +7,7 @@ const timeline = [
     year: "2025",
     title: "BS Zoology",
     institution: "Virtual University of Pakistan",
-    details: "CGPA: 3.92/4.0 (HEC equivalent: 86.45%) · 102 credit hours + 34 via lateral entry · HEC-attested transcript · English medium",
+    details: "CGPA: 3.92/4.0 (HEC equivalent: 86.45%) · 102 credit hours + 34 via lateral entry · English medium",
   },
   {
     year: "2021",
