@@ -38,7 +38,7 @@ const certifications = [
   { name: "Introduction to Microsoft Excel", platform: "Coursera", link: "https://coursera.org/verify/UWLP6SISILPM", certImg: "/certificates/excel-coursera.jpg" },
   { name: "Learn Microsoft Excel: From Zero to Hero", platform: "Udemy", link: "https://www.udemy.com/certificate/UC-61317f9f-c813-4542-b9c2-a521021c7a77", certImg: "/certificates/excel-udemy.jpg" },
   { name: "Wildlife Conservation & Ecosystems", platform: "Alison", link: "https://alison.com/certification/check/07ac395d8a", certImg: "/certificates/wildlife-conservation-ecosystems.jpg" },
-  { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9" },
+  { name: "Introduction to Ornithology", platform: "Alison", link: "https://alison.com/certification/check/89d22fa6d9", certImg: "/certificates/ornithology-alison.jpg" },
   { name: "Wildlife Tracking & Monitoring", platform: "Alison", link: "https://alison.com/certification/check/e13888f9ee", certImg: "/certificates/wildlife-tracking.jpg" },
   { name: "Introduction to Wildlife Conservation", platform: "Alison", link: "https://alison.com/certification/check/$2y$10$R8XLJSe7XQvxTBU9nGBa.Fxx2G7HQIRJYP2RuuK5HQgwDrtGeQgC", certImg: "/certificates/wildlife-conservation-intro.jpg" },
   { name: "Climate Champion", platform: "UN CC:Learn", link: null, certImg: "/certificates/climate-champion.jpg" },
