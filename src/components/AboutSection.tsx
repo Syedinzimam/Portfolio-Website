@@ -35,13 +35,13 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-4 text-ink/85 font-body text-base leading-relaxed max-w-prose text-pretty">
               <p>
-                I am a conservation biologist from Booni, Upper Chitral, Pakistan, one of the most biodiverse mountain regions on Earth. With a dual academic background in Forestry and Zoology, I bridge ecosystem-level and species-level thinking in ways few researchers can.
+                I am a conservation biologist from Chitral, Pakistan, one of the most biodiverse yet least-studied region. With a dual academic background in Forestry and Zoology, I bring both ecosystem-level and species-level understanding to conservation science.
               </p>
               <p>
-                Growing up alongside my father, a Range Wildlife Officer, I developed an intimate connection to the wildlife of the Hindu Kush-Himalaya. That connection has since evolved into rigorous scientific inquiry: from species distribution modelling and biodiversity analysis to citizen science and field documentation.
+                Growing up alongside my father, a Range Wildlife Officer, I developed an intimate connection to the wildlife of the Hindu Kush-Himalaya. That connection has since evolved into rigorous scientific work: biodiversity hotspot analysis, species distribution modelling, citizen science, and original field documentation in regions where baseline data barely exists.
               </p>
               <p>
-                My goal is to pursue an MS in wildlife conservation or ecology internationally, and return to Pakistan to build the conservation science infrastructure my homeland deserves.
+                I actively seek opportunities in research, graduate programs, fellowships, and conservation projects where rigorous science meets real-world impact in regions like the Hindu Kush-Himalaya.
               </p>
             </div>
           </motion.div>
