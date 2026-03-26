@@ -20,18 +20,8 @@ export default function FieldWorkSection() {
         >
           {/* Left — decorative map area */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex items-center justify-center">
-            <div className="relative w-full aspect-square max-w-sm rounded-2xl bg-cream border border-forest/10 flex items-center justify-center overflow-hidden">
-              {/* Stylized map illustration placeholder */}
-              <svg viewBox="0 0 200 200" className="w-3/4 h-3/4 text-forest/15">
-                <path d="M30 140 Q50 100 70 120 Q90 80 110 100 Q130 60 150 90 Q170 70 180 80 L180 180 L20 180 Z" fill="currentColor" />
-                <circle cx="80" cy="95" r="4" fill="hsl(var(--forest))" opacity="0.6" />
-                <circle cx="120" cy="75" r="3" fill="hsl(var(--gold))" opacity="0.7" />
-                <circle cx="55" cy="115" r="3" fill="hsl(var(--moss))" opacity="0.6" />
-                <circle cx="145" cy="82" r="3.5" fill="hsl(var(--bark))" opacity="0.5" />
-              </svg>
-              <div className="absolute bottom-4 left-4 right-4 text-center">
-                <span className="font-accent text-sm text-stone">Upper Chitral · Gilgit-Baltistan · Hindu Kush</span>
-              </div>
+            <div className="relative w-full aspect-square max-w-sm rounded-2xl border border-forest/10 overflow-hidden">
+              <img src={collageImg} alt="Wildlife and nature collage from fieldwork" className="w-full h-full object-cover" />
             </div>
           </motion.div>
 
