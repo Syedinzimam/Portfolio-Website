@@ -20,8 +20,8 @@ export default function FieldWorkSection() {
         >
           {/* Left — decorative map area */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex items-center justify-center">
-            <div className="relative w-full aspect-square max-w-sm rounded-2xl border border-forest/10 overflow-hidden">
-              <img src={collageImg} alt="Wildlife and nature collage from fieldwork" className="w-full h-full object-cover" />
+            <div className="relative w-full rounded-2xl border border-forest/10 overflow-hidden">
+              <img src={collageImg} alt="Wildlife and nature collage from fieldwork" className="w-full h-auto object-contain" />
             </div>
           </motion.div>
 
