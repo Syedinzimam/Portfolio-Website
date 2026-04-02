@@ -20,7 +20,7 @@ export default function Index() {
       <FieldWorkSection />
       <SkillsSection />
       <EducationSection />
-      <GallerySection />
+      <GalleryPreview />
       <BlogSection />
       <ContactSection />
       <Footer />
