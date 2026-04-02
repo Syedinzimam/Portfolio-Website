@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { ChevronDown, ExternalLink, Eye, X } from "lucide-react";
+import { ExternalLink, Eye, X } from "lucide-react";
 
 const timeline = [
   {
