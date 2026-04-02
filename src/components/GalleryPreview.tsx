@@ -50,7 +50,7 @@ export default function GalleryPreview() {
                 <h3 className="font-display text-sm md:text-base text-ink font-semibold leading-snug line-clamp-2">
                   {item.caption}
                 </h3>
-                <p className="text-stone font-body text-xs md:text-sm mt-1 line-clamp-2">
+                <p className="text-stone font-body text-xs md:text-sm mt-1">
                   {item.description}
                 </p>
               </div>
