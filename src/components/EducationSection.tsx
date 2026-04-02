@@ -92,39 +92,24 @@ export default function EducationSection() {
 
           {/* Certifications */}
           <motion.div variants={fadeUp} transition={{ duration: 0.5 }}>
-            <button
-              onClick={() => setCertsOpen(!certsOpen)}
-              className="flex items-center gap-2 text-forest font-body text-sm hover:text-moss transition-colors active:scale-[0.97]"
-            >
-              Online Certifications
-              <ChevronDown
-                size={16}
-                className={`transition-transform duration-300 ${certsOpen ? "rotate-180" : ""}`}
-              />
-            </button>
-            {certsOpen && (
-              <motion.div
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: "auto" }}
-                className="flex flex-wrap gap-2 mt-4"
-              >
-                {certifications.map((cert) => (
-                  <span key={cert.name} className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8">
-                    {cert.name} ({cert.platform})
-                    {cert.link && (
-                      <a href={cert.link} target="_blank" rel="noopener noreferrer" className="hover:text-forest transition-colors" title="Verify">
-                        <ExternalLink size={10} />
-                      </a>
-                    )}
-                    {cert.certImg && (
-                      <button onClick={() => setViewingCert(cert.certImg!)} className="hover:text-forest transition-colors" title="View Certificate">
-                        <Eye size={10} />
-                      </button>
-                    )}
-                  </span>
-                ))}
-              </motion.div>
-            )}
+            <h3 className="font-display text-lg font-semibold text-ink mb-4">Online Certifications</h3>
+            <div className="flex flex-wrap gap-2">
+              {certifications.map((cert) => (
+                <span key={cert.name} className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream text-ink/75 text-xs font-body rounded-full border border-forest/8">
+                  {cert.name} ({cert.platform})
+                  {cert.link && (
+                    <a href={cert.link} target="_blank" rel="noopener noreferrer" className="hover:text-forest transition-colors" title="Verify">
+                      <ExternalLink size={10} />
+                    </a>
+                  )}
+                  {cert.certImg && (
+                    <button onClick={() => setViewingCert(cert.certImg!)} className="hover:text-forest transition-colors" title="View Certificate">
+                      <Eye size={10} />
+                    </button>
+                  )}
+                </span>
+              ))}
+            </div>
           </motion.div>
         </motion.div>
       </div>
