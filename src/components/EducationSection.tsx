@@ -53,7 +53,6 @@ const fadeUp = {
 };
 
 export default function EducationSection() {
-  const [certsOpen, setCertsOpen] = useState(false);
   const [viewingCert, setViewingCert] = useState<string | null>(null);
 
   return (
