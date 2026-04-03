@@ -52,7 +52,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-08.jpg",
     alt: "Blue Lake Naltar Valley",
     caption: "Field Visit to Blue Lake – Naltar Valley",
-    description: "Exploring the unique alpine ecosystem of Blue Lake, Naltar, during the B.Sc. Forestry Hill Tour — observing high-altitude biodiversity and its conservation value."
+    description: "Exploring the unique alpine ecosystem of Blue Lake, Naltar, during the B.Sc. Forestry Hill Tour, observing high-altitude biodiversity and its conservation value."
   },
   {
     src: "/gallery/photo-09.jpg",
