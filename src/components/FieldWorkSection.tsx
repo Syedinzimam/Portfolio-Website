@@ -66,6 +66,14 @@ export default function FieldWorkSection() {
               <p className="text-sm text-ink/80 font-body">
                 I serve as Regional Coordinator for Gilgit-Baltistan (Aug 2023 to present), contributing to systematic butterfly documentation across one of Pakistan's most biodiverse regions.
               </p>
+              <a
+                href="https://pakbutterflysociety.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm text-forest hover:text-moss transition-colors font-body"
+              >
+                Visit Pakistan Butterfly Society <ExternalLink size={13} />
+              </a>
             </div>
 
           </motion.div>
