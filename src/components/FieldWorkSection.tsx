@@ -18,14 +18,14 @@ export default function FieldWorkSection() {
           transition={{ staggerChildren: 0.12 }}
           className="grid md:grid-cols-2 gap-12 md:gap-16"
         >
-          {/* Left — decorative map area */}
+          {/* Left decorative map area */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex items-center justify-center">
             <div className="relative w-full rounded-2xl border border-forest/10 overflow-hidden">
               <img src={collageImg} alt="Wildlife and nature collage from fieldwork" className="w-full h-auto object-contain" />
             </div>
           </motion.div>
 
-          {/* Right — content */}
+          {/* Right content */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6, delay: 0.1 }} className="space-y-8">
             <div>
               <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance mb-2">

@@ -22,7 +22,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-03.jpg",
     alt: "Kalasha Valley visit",
     caption: "Visit to Kalasha Valley, Bhumboret – Chitral",
-    description: "Explored the unique cultural and ecological landscape of Kalasha Bhumboret, home to the indigenous Kalash community. The visit offered exposure to traditional lifestyles, community-based resource use, and the harmonious relationship between local people and their natural environment — key themes in sustainable development and conservation."
+    description: "Explored the unique cultural and ecological landscape of Kalasha Bhumboret, home to the indigenous Kalash community. The visit offered exposure to traditional lifestyles, community-based resource use, and the harmonious relationship between local people and their natural environment, key themes in sustainable development and conservation."
   },
   {
     src: "/gallery/photo-04.jpg",
@@ -52,7 +52,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-08.jpg",
     alt: "Blue Lake Naltar Valley",
     caption: "Field Visit to Blue Lake – Naltar Valley",
-    description: "Exploring the unique alpine ecosystem of Blue Lake, Naltar, during the B.Sc. Forestry Hill Tour — observing high-altitude biodiversity and its conservation value."
+    description: "Exploring the unique alpine ecosystem of Blue Lake, Naltar, during the B.Sc. Forestry Hill Tour, observing high-altitude biodiversity and its conservation value."
   },
   {
     src: "/gallery/photo-09.jpg",
@@ -76,7 +76,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-12.jpg",
     alt: "Rama Meadows Astore",
     caption: "Exploring the Serene Landscapes of Rama Meadows, Astore",
-    description: "Experiencing the breathtaking beauty of Rama Meadows during the Hill Tour — observing alpine vegetation, mountain ecology, and the harmony of nature in a high-altitude ecosystem."
+    description: "Experiencing the breathtaking beauty of Rama Meadows during the Hill Tour, observing alpine vegetation, mountain ecology, and the harmony of nature in a high-altitude ecosystem."
   },
   {
     src: "/gallery/photo-13.jpg",
@@ -286,7 +286,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-47.jpg",
     alt: "Peatland ecosystem at Langar Shandur",
     caption: "Peatland Ecosystem Study at Langar, Shandur",
-    description: "B.Sc. Forestry cohort at Langar near Shandoor, engaging in hands-on study of the peatland ecosystem — exploring carbon storage, wetland biodiversity, and conservation practices."
+    description: "B.Sc. Forestry cohort at Langar near Shandoor, engaging in hands-on study of the peatland ecosystem, exploring carbon storage, wetland biodiversity, and conservation practices."
   },
   {
     src: "/gallery/photo-48.jpg",
