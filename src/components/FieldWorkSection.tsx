@@ -25,7 +25,7 @@ export default function FieldWorkSection() {
             </div>
           </motion.div>
 
-          {/* Right — content */}
+          {/* Right content */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6, delay: 0.1 }} className="space-y-8">
             <div>
               <h2 className="font-display text-3xl md:text-4xl text-ink font-semibold text-balance mb-2">

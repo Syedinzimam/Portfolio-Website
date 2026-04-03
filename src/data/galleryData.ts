@@ -286,7 +286,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-47.jpg",
     alt: "Peatland ecosystem at Langar Shandur",
     caption: "Peatland Ecosystem Study at Langar, Shandur",
-    description: "B.Sc. Forestry cohort at Langar near Shandoor, engaging in hands-on study of the peatland ecosystem — exploring carbon storage, wetland biodiversity, and conservation practices."
+    description: "B.Sc. Forestry cohort at Langar near Shandoor, engaging in hands-on study of the peatland ecosystem, exploring carbon storage, wetland biodiversity, and conservation practices."
   },
   {
     src: "/gallery/photo-48.jpg",
