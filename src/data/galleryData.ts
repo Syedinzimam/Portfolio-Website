@@ -76,7 +76,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-12.jpg",
     alt: "Rama Meadows Astore",
     caption: "Exploring the Serene Landscapes of Rama Meadows, Astore",
-    description: "Experiencing the breathtaking beauty of Rama Meadows during the Hill Tour — observing alpine vegetation, mountain ecology, and the harmony of nature in a high-altitude ecosystem."
+    description: "Experiencing the breathtaking beauty of Rama Meadows during the Hill Tour, observing alpine vegetation, mountain ecology, and the harmony of nature in a high-altitude ecosystem."
   },
   {
     src: "/gallery/photo-13.jpg",
