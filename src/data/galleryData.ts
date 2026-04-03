@@ -22,7 +22,7 @@ export const galleryItems: GalleryItem[] = [
     src: "/gallery/photo-03.jpg",
     alt: "Kalasha Valley visit",
     caption: "Visit to Kalasha Valley, Bhumboret – Chitral",
-    description: "Explored the unique cultural and ecological landscape of Kalasha Bhumboret, home to the indigenous Kalash community. The visit offered exposure to traditional lifestyles, community-based resource use, and the harmonious relationship between local people and their natural environment — key themes in sustainable development and conservation."
+    description: "Explored the unique cultural and ecological landscape of Kalasha Bhumboret, home to the indigenous Kalash community. The visit offered exposure to traditional lifestyles, community-based resource use, and the harmonious relationship between local people and their natural environment, key themes in sustainable development and conservation."
   },
   {
     src: "/gallery/photo-04.jpg",
