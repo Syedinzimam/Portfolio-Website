@@ -92,7 +92,8 @@ export default function HeroSection() {
             Explore My Research
           </a>
           <a
-            href="#contact"
+            href="/SyedInzimam_CV.pdf"
+            download="SyedInzimam_CV.pdf"
             className="px-7 py-3 border border-ink text-ink font-body text-sm rounded-md hover:bg-ink/5 transition-colors duration-200 active:scale-[0.97] transition-transform"
           >
             Download CV
