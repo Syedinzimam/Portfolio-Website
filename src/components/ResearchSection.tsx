@@ -61,7 +61,7 @@ const projects: Project[] = [
     metrics: "2,282+ trap-nights · 1.2 to 1.6°C warming · 46 years staff testimony",
     tags: ["Camera Trapping", "Climate Change", "R", "Field Interviews", "Synthesis Paper"],
     note: "Research synthesis, not peer-reviewed. Independent research initiative.",
-    live: "https://drive.google.com/file/d/1TRk5A29dQmHcJuAQioljpooBU8NIASZt/view?usp=drive_link",
+    live: "https://drive.google.com/uc?export=download&id=1TRk5A29dQmHcJuAQioljpooBU8NIASZt",
     liveLabel: "Read Full Paper",
   },
 ];
