@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import profilePhoto from "@/assets/profile-photo.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
@@ -19,9 +20,7 @@ export default function AboutSection() {
           {/* Photo */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="md:col-span-2 flex justify-center">
             <div className="relative w-64 h-72 md:w-72 md:h-80 rounded-lg overflow-hidden border-2 border-forest/20 shadow-lg shadow-forest/5">
-              <div className="w-full h-full bg-gradient-to-br from-moss/20 to-forest/10 flex items-center justify-center">
-                <span className="font-display text-6xl text-forest/40">SIS</span>
-              </div>
+              <img src={profilePhoto} alt="Syed Inzimam Ali Shah" className="w-full h-full object-cover" />
               {/* Botanical frame accent */}
               <div className="absolute -top-2 -left-2 w-8 h-8 border-t-2 border-l-2 border-forest/30 rounded-tl-md" />
               <div className="absolute -bottom-2 -right-2 w-8 h-8 border-b-2 border-r-2 border-forest/30 rounded-br-md" />
