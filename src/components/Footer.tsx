@@ -1,4 +1,4 @@
-const navLinks = ["About", "Research", "Field Work", "Skills", "Education", "Blog", "Contact"];
+const navLinks = ["About", "Research", "Field Work", "Skills", "Education", "Contact"];
 
 export default function Footer() {
   return (

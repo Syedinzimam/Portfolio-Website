@@ -6,7 +6,7 @@ import FieldWorkSection from "@/components/FieldWorkSection";
 import SkillsSection from "@/components/SkillsSection";
 import EducationSection from "@/components/EducationSection";
 import GalleryPreview from "@/components/GalleryPreview";
-import BlogSection from "@/components/BlogSection";
+
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -21,7 +21,7 @@ export default function Index() {
       <SkillsSection />
       <EducationSection />
       <GalleryPreview />
-      <BlogSection />
+      
       <ContactSection />
       <Footer />
     </div>
