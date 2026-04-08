@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Bug, Bird } from "lucide-react";
-import collageImg from "@/assets/gallery/collage.jpeg";
+import { ExternalLink, Bug, Bird, MapPin, Leaf } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
@@ -20,8 +19,26 @@ export default function FieldWorkSection() {
         >
           {/* Left decorative map area */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex items-center justify-center">
-            <div className="relative w-full rounded-2xl border border-forest/10 overflow-hidden">
-              <img src={collageImg} alt="Wildlife and nature collage from fieldwork" className="w-full h-auto object-contain" />
+            <div className="relative w-full aspect-square max-w-sm rounded-2xl border border-forest/10 overflow-hidden bg-gradient-to-br from-forest/5 via-moss/10 to-gold/5">
+              {/* Decorative field illustration */}
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 text-forest/30">
+                <MapPin size={48} strokeWidth={1} />
+                <div className="flex gap-3">
+                  <Leaf size={28} strokeWidth={1} className="text-moss/40" />
+                  <Bug size={28} strokeWidth={1} className="text-forest/30" />
+                  <Bird size={28} strokeWidth={1} className="text-gold/40" />
+                </div>
+                <p className="font-mono-data text-xs text-forest/25 tracking-widest uppercase">Field Notes</p>
+              </div>
+              {/* Decorative grid lines */}
+              <svg className="absolute inset-0 w-full h-full opacity-[0.06]" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="fieldGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+                    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="currentColor" strokeWidth="0.5" className="text-forest" />
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#fieldGrid)" />
+              </svg>
             </div>
           </motion.div>
 
