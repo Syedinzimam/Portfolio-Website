@@ -1,6 +1,6 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import { ExternalLink, Eye, X } from "lucide-react";
+import { ExternalLink, Eye, X, FileText, GraduationCap } from "lucide-react";
 
 const timeline = [
   {
@@ -8,24 +8,32 @@ const timeline = [
     title: "BS Zoology",
     institution: "Virtual University of Pakistan",
     details: "CGPA: 3.92/4.0 (HEC equivalent: 86.45%) · 102 credit hours + 34 via lateral entry · English medium",
+    degree: "/education/bs-degree.pdf",
+    transcript: "/education/bs-transcript.pdf",
   },
   {
     year: "2021",
     title: "BSc Forestry",
     institution: "Pakistan Forest Institute / University of Peshawar",
     details: "Score: 2441/3250, First Division · Foundation in ecosystem and forest ecology",
+    degree: "/education/bsc-degree.pdf",
+    transcript: "/education/bsc-transcript.pdf",
   },
   {
     year: "",
     title: "HSSC Pre-Medical",
     institution: "Pamir Public School, Chitral",
     details: "Grade A (74.8%)",
+    degree: "/education/hssc-certificate.pdf",
+    transcript: "/education/hssc-transcript.pdf",
   },
   {
     year: "",
     title: "SSC Science",
     institution: "Orion School, Chitral",
     details: "Grade A+ (86.9%)",
+    degree: "/education/ssc-certificate.pdf",
+    transcript: "/education/ssc-transcript.pdf",
   },
 ];
 
