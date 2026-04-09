@@ -242,3 +242,49 @@ export default function EducationSection() {
       </div>
 
       {/* Certificate Image Modal */}
+      {viewingCert && (
+        <div className="fixed inset-0 z-50 overflow-y-auto bg-ink/70 backdrop-blur-sm p-4 md:p-8" onClick={() => setViewingCert(null)}>
+          <div className="relative max-w-4xl w-full mx-auto my-4" onClick={(e) => e.stopPropagation()}>
+            <button onClick={() => setViewingCert(null)} className="sticky top-0 float-right text-cream hover:text-white transition-colors z-10 bg-ink/50 rounded-full p-1.5">
+              <X size={22} />
+            </button>
+            <img src={viewingCert} alt="Certificate" className="w-full rounded-lg shadow-2xl" />
+          </div>
+        </div>
+      )}
+
+      {/* PDF Viewer Modal */}
+      <AnimatePresence>
+        {viewingPdf && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-ink/80 backdrop-blur-sm p-4 md:p-8"
+            onClick={() => setViewingPdf(null)}
+          >
+            <motion.div
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.9, opacity: 0 }}
+              className="relative w-full max-w-5xl h-[85vh] bg-cream rounded-lg shadow-2xl overflow-hidden"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button
+                onClick={() => setViewingPdf(null)}
+                className="absolute top-3 right-3 z-10 text-ink/70 hover:text-ink transition-colors bg-cream/90 rounded-full p-1.5 shadow"
+              >
+                <X size={20} />
+              </button>
+              <iframe
+                src={viewingPdf}
+                className="w-full h-full"
+                title="Document Viewer"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </section>
+  );
+}
