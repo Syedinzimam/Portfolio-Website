@@ -1,6 +1,6 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import { ExternalLink, Eye, X } from "lucide-react";
+import { ExternalLink, Eye, X, FileText, GraduationCap } from "lucide-react";
 
 const timeline = [
   {
@@ -8,24 +8,32 @@ const timeline = [
     title: "BS Zoology",
     institution: "Virtual University of Pakistan",
     details: "CGPA: 3.92/4.0 (HEC equivalent: 86.45%) · 102 credit hours + 34 via lateral entry · English medium",
+    degree: "/education/bs-degree.pdf",
+    transcript: "/education/bs-transcript.pdf",
   },
   {
     year: "2021",
     title: "BSc Forestry",
     institution: "Pakistan Forest Institute / University of Peshawar",
     details: "Score: 2441/3250, First Division · Foundation in ecosystem and forest ecology",
+    degree: "/education/bsc-degree.pdf",
+    transcript: "/education/bsc-transcript.pdf",
   },
   {
     year: "",
     title: "HSSC Pre-Medical",
     institution: "Pamir Public School, Chitral",
     details: "Grade A (74.8%)",
+    degree: "/education/hssc-certificate.pdf",
+    transcript: "/education/hssc-transcript.pdf",
   },
   {
     year: "",
     title: "SSC Science",
     institution: "Orion School, Chitral",
     details: "Grade A+ (86.9%)",
+    degree: "/education/ssc-certificate.pdf",
+    transcript: "/education/ssc-transcript.pdf",
   },
 ];
 
@@ -54,6 +62,7 @@ const fadeUp = {
 
 export default function EducationSection() {
   const [viewingCert, setViewingCert] = useState<string | null>(null);
+  const [viewingPdf, setViewingPdf] = useState<string | null>(null);
 
   return (
     <section id="education" className="py-24 md:py-32 bg-ivory">
@@ -77,7 +86,6 @@ export default function EducationSection() {
                 transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="relative pl-8"
               >
-                {/* Dot */}
                 <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cream border-2 border-forest" />
                 {item.year && (
                   <span className="font-mono-data text-xs text-moss mb-1 block">{item.year}</span>
@@ -85,6 +93,22 @@ export default function EducationSection() {
                 <h3 className="font-display text-lg font-semibold text-ink">{item.title}</h3>
                 <p className="text-sm text-bark font-accent mb-1">{item.institution}</p>
                 <p className="text-sm text-ink/70 font-body">{item.details}</p>
+                <div className="flex gap-2 mt-2">
+                  <button
+                    onClick={() => setViewingPdf(item.degree)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-body rounded-full border border-forest/20 bg-cream text-forest hover:bg-forest hover:text-cream transition-colors"
+                  >
+                    <GraduationCap size={12} />
+                    View {item.title.startsWith("BS") ? "Degree" : "Certificate"}
+                  </button>
+                  <button
+                    onClick={() => setViewingPdf(item.transcript)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-body rounded-full border border-forest/20 bg-cream text-forest hover:bg-forest hover:text-cream transition-colors"
+                  >
+                    <FileText size={12} />
+                    View Transcript
+                  </button>
+                </div>
               </motion.div>
             ))}
           </div>
@@ -124,6 +148,39 @@ export default function EducationSection() {
           </div>
         </div>
       )}
+
+      {/* PDF Viewer Modal */}
+      <AnimatePresence>
+        {viewingPdf && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-ink/80 backdrop-blur-sm p-4 md:p-8"
+            onClick={() => setViewingPdf(null)}
+          >
+            <motion.div
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.9, opacity: 0 }}
+              className="relative w-full max-w-5xl h-[85vh] bg-cream rounded-lg shadow-2xl overflow-hidden"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button
+                onClick={() => setViewingPdf(null)}
+                className="absolute top-3 right-3 z-10 text-ink/70 hover:text-ink transition-colors bg-cream/90 rounded-full p-1.5 shadow"
+              >
+                <X size={20} />
+              </button>
+              <iframe
+                src={viewingPdf}
+                className="w-full h-full"
+                title="Document Viewer"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }
