@@ -1,10 +1,19 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Bug, Bird, MapPin, Leaf } from "lucide-react";
+import { ExternalLink, Bug, Bird } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
   visible: { opacity: 1, y: 0, filter: "blur(0px)" },
 };
+
+const speciesPhotos = [
+  { src: "/fieldwork/species-01.jpg", alt: "Bird of prey – field observation", label: "Raptor" },
+  { src: "/fieldwork/species-02.jpg", alt: "Hottentotta alticola scorpion", label: "Hottentotta alticola" },
+  { src: "/fieldwork/species-03.jpg", alt: "Chitral inky skipper butterfly", label: "Chitral Inky Skipper" },
+  { src: "/fieldwork/species-04.jpg", alt: "Small mammal field observation", label: "Small Mammal" },
+  { src: "/fieldwork/species-05.jpg", alt: "Chitral gecko on rock", label: "Chitral Gecko" },
+  { src: "/fieldwork/species-06.jpg", alt: "Alpine plant species among rocks", label: "Alpine Flora" },
+];
 
 export default function FieldWorkSection() {
   return (
@@ -17,28 +26,28 @@ export default function FieldWorkSection() {
           transition={{ staggerChildren: 0.12 }}
           className="grid md:grid-cols-2 gap-12 md:gap-16"
         >
-          {/* Left decorative map area */}
+          {/* Left – 2×3 species photo grid */}
           <motion.div variants={fadeUp} transition={{ duration: 0.6 }} className="flex items-center justify-center">
-            <div className="relative w-full aspect-square max-w-sm rounded-2xl border border-forest/10 overflow-hidden bg-gradient-to-br from-forest/5 via-moss/10 to-gold/5">
-              {/* Decorative field illustration */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 text-forest/30">
-                <MapPin size={48} strokeWidth={1} />
-                <div className="flex gap-3">
-                  <Leaf size={28} strokeWidth={1} className="text-moss/40" />
-                  <Bug size={28} strokeWidth={1} className="text-forest/30" />
-                  <Bird size={28} strokeWidth={1} className="text-gold/40" />
-                </div>
-                <p className="font-mono-data text-xs text-forest/25 tracking-widest uppercase">Field Notes</p>
-              </div>
-              {/* Decorative grid lines */}
-              <svg className="absolute inset-0 w-full h-full opacity-[0.06]" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <pattern id="fieldGrid" width="30" height="30" patternUnits="userSpaceOnUse">
-                    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="currentColor" strokeWidth="0.5" className="text-forest" />
-                  </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#fieldGrid)" />
-              </svg>
+            <div className="grid grid-cols-2 gap-2 w-full max-w-sm">
+              {speciesPhotos.map((photo, i) => (
+                <motion.div
+                  key={i}
+                  variants={fadeUp}
+                  transition={{ duration: 0.5, delay: i * 0.08 }}
+                  className="group relative aspect-square rounded-lg overflow-hidden border border-forest/10"
+                >
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <span className="absolute bottom-1.5 left-2 right-2 text-[10px] font-mono-data text-ivory opacity-0 group-hover:opacity-100 transition-opacity duration-300 truncate">
+                    {photo.label}
+                  </span>
+                </motion.div>
+              ))}
             </div>
           </motion.div>
 
