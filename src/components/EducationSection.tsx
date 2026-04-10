@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import { ExternalLink, Eye, X, FileText, GraduationCap } from "lucide-react";
+import { ExternalLink, Eye, X, GraduationCap, FileText, ChevronLeft, ChevronRight } from "lucide-react";
 
 const timeline = [
   {
@@ -8,32 +8,32 @@ const timeline = [
     title: "BS Zoology",
     institution: "Virtual University of Pakistan",
     details: "CGPA: 3.92/4.0 (HEC equivalent: 86.45%) · 102 credit hours + 34 via lateral entry · English medium",
-    degree: "/education/bs-degree.pdf",
-    transcript: "/education/bs-transcript.pdf",
+    degreeImages: ["/education/bs-degree-1.jpg", "/education/bs-degree-2.jpg"],
+    transcriptImages: ["/education/bs-transcript-1.jpg", "/education/bs-transcript-2.jpg"],
   },
   {
     year: "2021",
     title: "BSc Forestry",
     institution: "Pakistan Forest Institute / University of Peshawar",
     details: "Score: 2441/3250, First Division · Foundation in ecosystem and forest ecology",
-    degree: "/education/bsc-degree.pdf",
-    transcript: "/education/bsc-transcript.pdf",
+    degreeImages: ["/education/bsc-degree-1.jpg", "/education/bsc-degree-2.jpg"],
+    transcriptImages: ["/education/bsc-transcript-1.jpg", "/education/bsc-transcript-2.jpg", "/education/bsc-transcript-3.jpg", "/education/bsc-transcript-4.jpg", "/education/bsc-transcript-5.jpg"],
   },
   {
     year: "",
     title: "HSSC Pre-Medical",
     institution: "Pamir Public School, Chitral",
     details: "Grade A (74.8%)",
-    degree: "/education/hssc-certificate.pdf",
-    transcript: "/education/hssc-transcript.pdf",
+    degreeImages: ["/education/hssc-certificate-1.jpg", "/education/hssc-certificate-2.jpg"],
+    transcriptImages: ["/education/hssc-transcript-1.jpg", "/education/hssc-transcript-2.jpg"],
   },
   {
     year: "",
     title: "SSC Science",
     institution: "Orion School, Chitral",
     details: "Grade A+ (86.9%)",
-    degree: "/education/ssc-certificate.pdf",
-    transcript: "/education/ssc-transcript.pdf",
+    degreeImages: ["/education/ssc-certificate-1.jpg", "/education/ssc-certificate-2.jpg"],
+    transcriptImages: ["/education/ssc-transcript-1.jpg", "/education/ssc-transcript-2.jpg"],
   },
 ];
 
@@ -62,7 +62,21 @@ const fadeUp = {
 
 export default function EducationSection() {
   const [viewingCert, setViewingCert] = useState<string | null>(null);
-  const [viewingPdf, setViewingPdf] = useState<string | null>(null);
+  const [viewingImages, setViewingImages] = useState<string[] | null>(null);
+  const [viewingTitle, setViewingTitle] = useState("");
+  const [currentPage, setCurrentPage] = useState(0);
+
+  const openViewer = (images: string[], title: string) => {
+    setViewingImages(images);
+    setViewingTitle(title);
+    setCurrentPage(0);
+  };
+
+  const closeViewer = () => {
+    setViewingImages(null);
+    setViewingTitle("");
+    setCurrentPage(0);
+  };
 
   return (
     <section id="education" className="py-24 md:py-32 bg-ivory">
@@ -95,14 +109,14 @@ export default function EducationSection() {
                 <p className="text-sm text-ink/70 font-body">{item.details}</p>
                 <div className="flex gap-2 mt-2">
                   <button
-                    onClick={() => setViewingPdf(item.degree)}
+                    onClick={() => openViewer(item.degreeImages, `${item.title} – ${item.title.startsWith("BS") ? "Degree" : "Certificate"}`)}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-body rounded-full border border-forest/20 bg-cream text-forest hover:bg-forest hover:text-cream transition-colors"
                   >
                     <GraduationCap size={12} />
                     View {item.title.startsWith("BS") ? "Degree" : "Certificate"}
                   </button>
                   <button
-                    onClick={() => setViewingPdf(item.transcript)}
+                    onClick={() => openViewer(item.transcriptImages, `${item.title} – Transcript`)}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-body rounded-full border border-forest/20 bg-cream text-forest hover:bg-forest hover:text-cream transition-colors"
                   >
                     <FileText size={12} />
@@ -149,34 +163,61 @@ export default function EducationSection() {
         </div>
       )}
 
-      {/* PDF Viewer Modal */}
+      {/* Document Image Viewer Modal */}
       <AnimatePresence>
-        {viewingPdf && (
+        {viewingImages && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-ink/80 backdrop-blur-sm p-4 md:p-8"
-            onClick={() => setViewingPdf(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-ink/90 backdrop-blur-sm p-4"
+            onClick={closeViewer}
           >
             <motion.div
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.9, opacity: 0 }}
-              className="relative w-full max-w-5xl h-[85vh] bg-cream rounded-lg shadow-2xl overflow-hidden"
+              className="relative max-w-4xl w-full max-h-[90vh] flex flex-col items-center"
               onClick={(e) => e.stopPropagation()}
             >
               <button
-                onClick={() => setViewingPdf(null)}
-                className="absolute top-3 right-3 z-10 text-ink/70 hover:text-ink transition-colors bg-cream/90 rounded-full p-1.5 shadow"
+                onClick={closeViewer}
+                className="absolute -top-10 right-0 text-ivory/80 hover:text-ivory transition-colors"
               >
-                <X size={20} />
+                <X size={24} />
               </button>
-              <iframe
-                src={viewingPdf}
-                className="w-full h-full"
-                title="Document Viewer"
-              />
+
+              <p className="text-sm font-mono-data text-ivory/90 mb-3">
+                {viewingTitle} · Page {currentPage + 1} of {viewingImages.length}
+              </p>
+
+              <div className="relative w-full flex items-center justify-center">
+                {viewingImages.length > 1 && (
+                  <button
+                    onClick={() => setCurrentPage((p) => Math.max(0, p - 1))}
+                    disabled={currentPage === 0}
+                    className="absolute left-0 z-10 p-2 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
+                  >
+                    <ChevronLeft size={24} />
+                  </button>
+                )}
+
+                <img
+                  src={viewingImages[currentPage]}
+                  alt={`${viewingTitle} page ${currentPage + 1}`}
+                  className="max-h-[78vh] w-auto rounded-lg object-contain shadow-2xl"
+                />
+
+                {viewingImages.length > 1 && (
+                  <button
+                    onClick={() => setCurrentPage((p) => Math.min(viewingImages.length - 1, p + 1))}
+                    disabled={currentPage === viewingImages.length - 1}
+                    className="absolute right-0 z-10 p-2 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
+                  >
+                    <ChevronRight size={24} />
+                  </button>
+                )}
+              </div>
             </motion.div>
           </motion.div>
         )}
