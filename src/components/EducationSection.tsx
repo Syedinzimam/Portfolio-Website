@@ -1,4 +1,4 @@
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useState } from "react";
 import { ExternalLink, Eye, X, GraduationCap, FileText, ChevronLeft, ChevronRight } from "lucide-react";
 
