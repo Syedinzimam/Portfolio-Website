@@ -67,7 +67,7 @@ export default function GalleryPreview() {
           className="mt-8 flex justify-center"
         >
           <Link
-            to="/gallery"
+            to="/gallery?start=6"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest text-cream font-body text-sm font-medium hover:bg-moss transition-colors"
           >
             <Plus size={18} />

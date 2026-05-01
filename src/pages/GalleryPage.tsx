@@ -1,7 +1,7 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { X, ZoomIn, ArrowLeft } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { galleryItems, type GalleryItem } from "@/data/galleryData";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
