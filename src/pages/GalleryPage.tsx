@@ -13,10 +13,19 @@ const fadeUp = {
 
 export default function GalleryPage() {
   const [viewing, setViewing] = useState<GalleryItem | null>(null);
+  const [searchParams] = useSearchParams();
+  const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+    const startIndex = parseInt(searchParams.get("start") || "1", 10) - 1;
+    if (startIndex > 0 && itemRefs.current[startIndex]) {
+      setTimeout(() => {
+        itemRefs.current[startIndex]?.scrollIntoView({ behavior: "instant", block: "start" });
+      }, 100);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [searchParams]);
 
   return (
     <div className="min-h-screen bg-cream">
