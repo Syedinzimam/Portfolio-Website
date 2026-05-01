@@ -47,6 +47,7 @@ export default function GalleryPage() {
           <div className="space-y-5">
             {galleryItems.map((item, i) => (
               <motion.div
+                key={i}
                 ref={(el) => { itemRefs.current[i] = el; }}
                 initial="hidden"
                 whileInView="visible"
