@@ -1,7 +1,7 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { X, ZoomIn, ArrowLeft } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { galleryItems, type GalleryItem } from "@/data/galleryData";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -13,10 +13,19 @@ const fadeUp = {
 
 export default function GalleryPage() {
   const [viewing, setViewing] = useState<GalleryItem | null>(null);
+  const [searchParams] = useSearchParams();
+  const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+    const startIndex = parseInt(searchParams.get("start") || "1", 10) - 1;
+    if (startIndex > 0 && itemRefs.current[startIndex]) {
+      setTimeout(() => {
+        itemRefs.current[startIndex]?.scrollIntoView({ behavior: "instant", block: "start" });
+      }, 100);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [searchParams]);
 
   return (
     <div className="min-h-screen bg-cream">
@@ -39,6 +48,7 @@ export default function GalleryPage() {
             {galleryItems.map((item, i) => (
               <motion.div
                 key={i}
+                ref={(el) => { itemRefs.current[i] = el; }}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.1 }}
