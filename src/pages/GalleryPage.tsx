@@ -14,6 +14,10 @@ const fadeUp = {
 export default function GalleryPage() {
   const [viewing, setViewing] = useState<GalleryItem | null>(null);
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen bg-cream">
       <Navigation />
