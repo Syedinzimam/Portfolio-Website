@@ -164,64 +164,46 @@ export default function EducationSection() {
       )}
 
       {/* Document Image Viewer Modal */}
-      <AnimatePresence>
-        {viewingImages && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-ink/90 backdrop-blur-sm p-4"
-            onClick={closeViewer}
-          >
-            <motion.div
-              initial={{ scale: 0.9, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.9, opacity: 0 }}
-              className="relative max-w-4xl w-full max-h-[90vh] flex flex-col items-center"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                onClick={closeViewer}
-                className="absolute -top-10 right-0 text-ivory/80 hover:text-ivory transition-colors"
-              >
-                <X size={24} />
-              </button>
-
-              <p className="text-sm font-mono-data text-ivory/90 mb-3">
+      {/* Document Image Viewer Modal - scrollable like certificate viewer */}
+      {viewingImages && (
+        <div className="fixed inset-0 z-50 overflow-y-auto bg-ink/70 backdrop-blur-sm p-4 md:p-8" onClick={closeViewer}>
+          <div className="relative max-w-4xl w-full mx-auto my-4" onClick={(e) => e.stopPropagation()}>
+            <div className="sticky top-0 z-10 flex items-center justify-between mb-3">
+              <p className="text-sm font-mono-data text-ivory/90 bg-ink/50 px-3 py-1 rounded-full">
                 {viewingTitle} · Page {currentPage + 1} of {viewingImages.length}
               </p>
-
-              <div className="relative w-full flex items-center justify-center">
+              <div className="flex items-center gap-2">
                 {viewingImages.length > 1 && (
-                  <button
-                    onClick={() => setCurrentPage((p) => Math.max(0, p - 1))}
-                    disabled={currentPage === 0}
-                    className="absolute left-0 z-10 p-2 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
-                  >
-                    <ChevronLeft size={24} />
-                  </button>
+                  <>
+                    <button
+                      onClick={() => setCurrentPage((p) => Math.max(0, p - 1))}
+                      disabled={currentPage === 0}
+                      className="p-1.5 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
+                    >
+                      <ChevronLeft size={20} />
+                    </button>
+                    <button
+                      onClick={() => setCurrentPage((p) => Math.min(viewingImages.length - 1, p + 1))}
+                      disabled={currentPage === viewingImages.length - 1}
+                      className="p-1.5 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
+                    >
+                      <ChevronRight size={20} />
+                    </button>
+                  </>
                 )}
-
-                <img
-                  src={viewingImages[currentPage]}
-                  alt={`${viewingTitle} page ${currentPage + 1}`}
-                  className="max-h-[78vh] w-auto rounded-lg object-contain shadow-2xl"
-                />
-
-                {viewingImages.length > 1 && (
-                  <button
-                    onClick={() => setCurrentPage((p) => Math.min(viewingImages.length - 1, p + 1))}
-                    disabled={currentPage === viewingImages.length - 1}
-                    className="absolute right-0 z-10 p-2 rounded-full bg-ink/50 text-ivory/80 hover:text-ivory disabled:opacity-30 transition-all"
-                  >
-                    <ChevronRight size={24} />
-                  </button>
-                )}
+                <button onClick={closeViewer} className="text-cream hover:text-white transition-colors bg-ink/50 rounded-full p-1.5">
+                  <X size={22} />
+                </button>
               </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            </div>
+            <img
+              src={viewingImages[currentPage]}
+              alt={`${viewingTitle} page ${currentPage + 1}`}
+              className="w-full rounded-lg shadow-2xl"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }
