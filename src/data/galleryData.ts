@@ -295,7 +295,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Using a tree borer during the Working Plan tour at Shinkiari Forest Field Station to assess tree health and growth, gaining practical experience in forest management techniques."
   },
   {
-    src: "/gallery/photo-49.jpg",
+    src: "/gallery/bb1c8594-29de-4376-87b4-ed150eb86615.jpg",
     alt: "Group photo at Juglot Gilgit",
     caption: "B.Sc. Forestry Field Study at Juglot, Gilgit",
     description: "B.Sc. Forestry class group photo at Juglot, Gilgit-Baltistan, the only point on Earth where three of the world's greatest mountain ranges, the Himalayas, the Karakoram, and the Hindu Kush, converge. A defining moment in our field training, standing at the crossroads of geology, ecology, and conservation in one of Pakistan's most extraordinary landscapes."
