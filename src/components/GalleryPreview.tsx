@@ -1,6 +1,8 @@
+"use client";
+
 import { motion } from "framer-motion";
 import { Plus } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { galleryItems } from "@/data/galleryData";
 
 const fadeUp = {
@@ -67,7 +69,7 @@ export default function GalleryPreview() {
           className="mt-8 flex justify-center"
         >
           <Link
-            to="/gallery?start=5"
+            href="/gallery?start=5"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest text-cream font-body text-sm font-medium hover:bg-moss transition-colors"
           >
             <Plus size={18} />

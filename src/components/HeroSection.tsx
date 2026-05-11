@@ -1,6 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import heroMountains from "@/assets/hero-mountains.jpg";
 
 function AnimatedCounter({ target, label, suffix = "" }: { target: number; label: string; suffix?: string }) {
   const [count, setCount] = useState(0);
@@ -46,7 +47,7 @@ export default function HeroSection() {
       {/* Background mountain image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroMountains})` }}
+        style={{ backgroundImage: `url(/assets/hero-mountains.jpg)` }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-cream/60 via-cream/40 to-cream" />
       </div>

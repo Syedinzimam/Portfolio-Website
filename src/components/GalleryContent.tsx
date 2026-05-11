@@ -1,7 +1,10 @@
+"use client";
+
 import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { X, ZoomIn, ArrowLeft } from "lucide-react";
-import { Link, useSearchParams } from "react-router-dom";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { galleryItems, type GalleryItem } from "@/data/galleryData";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -11,21 +14,13 @@ const fadeUp = {
   visible: { opacity: 1, y: 0, filter: "blur(0px)" },
 };
 
-export default function GalleryPage() {
+export default function GalleryContent() {
   const [viewing, setViewing] = useState<GalleryItem | null>(null);
-  const [searchParams] = useSearchParams();
+  const searchParams = useSearchParams();
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
-    document.title = "Field Gallery | Syed Inzimam Ali Shah - Wildlife Photography Chitral";
-    const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", `Field photography gallery from Chitral and the Hindu Kush-Himalaya: ${galleryItems.length} images documenting biodiversity, wildlife, and conservation work by Syed Inzimam Ali Shah.`);
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://syedinzimam.com/gallery");
-  }, []);
-
-  useEffect(() => {
-    const startIndex = parseInt(searchParams.get("start") || "1", 10) - 1;
+    const startIndex = parseInt(searchParams?.get("start") || "1", 10) - 1;
     if (startIndex > 0 && itemRefs.current[startIndex]) {
       setTimeout(() => {
         itemRefs.current[startIndex]?.scrollIntoView({ behavior: "instant", block: "start" });
@@ -41,7 +36,7 @@ export default function GalleryPage() {
       <section className="pt-28 pb-24 md:pt-36 md:pb-32 bg-ivory">
         <div className="container max-w-5xl mx-auto px-4 md:px-8">
           <div className="flex items-center gap-3 mb-8">
-            <Link to="/#gallery" className="text-forest hover:text-moss transition-colors">
+            <Link href="/#gallery" className="text-forest hover:text-moss transition-colors">
               <ArrowLeft size={20} />
             </Link>
             <h1 className="font-display text-3xl md:text-4xl text-ink font-semibold">
@@ -100,7 +95,6 @@ export default function GalleryPage() {
       </section>
       <Footer />
 
-      {/* Lightbox */}
       {viewing && (
         <div className="fixed inset-0 z-50 overflow-y-auto bg-ink/80 backdrop-blur-sm p-4 md:p-8" onClick={() => setViewing(null)}>
           <div className="relative max-w-4xl w-full mx-auto my-4" onClick={(e) => e.stopPropagation()}>
