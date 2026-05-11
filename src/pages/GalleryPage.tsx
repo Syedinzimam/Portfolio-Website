@@ -17,6 +17,14 @@ export default function GalleryPage() {
   const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
+    document.title = "Field Gallery | Syed Inzimam Ali Shah - Wildlife Photography Chitral";
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", `Field photography gallery from Chitral and the Hindu Kush-Himalaya: ${galleryItems.length} images documenting biodiversity, wildlife, and conservation work by Syed Inzimam Ali Shah.`);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute("href", "https://syedinzimam.com/gallery");
+  }, []);
+
+  useEffect(() => {
     const startIndex = parseInt(searchParams.get("start") || "1", 10) - 1;
     if (startIndex > 0 && itemRefs.current[startIndex]) {
       setTimeout(() => {

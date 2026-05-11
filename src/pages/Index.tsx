@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
@@ -11,6 +12,12 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 export default function Index() {
+  useEffect(() => {
+    document.title = "Syed Inzimam Ali Shah | Wildlife Conservation Biologist, Chitral Pakistan";
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute("href", "https://syedinzimam.com/");
+  }, []);
+
   return (
     <div className="min-h-screen bg-cream">
       <Navigation />
